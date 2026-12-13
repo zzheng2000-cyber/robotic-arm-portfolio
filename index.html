@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f8f5">
+  <meta name="description" content="Explore the KUKA iiwa arm in 3D, compare seven controllers on 160 simulated paths and inspect a wrist movement that missed its deadline.">
+  <title>Robotic arm control · KUKA iiwa research portfolio</title>
+  <link rel="canonical" href="https://zzheng2000-cyber.github.io/robotic-arm-portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Robotic arm control · KUKA iiwa">
+  <meta property="og:description" content="Rotate a seven-joint arm, replay four recorded simulations and compare seven controllers on 160 motion paths.">
+  <meta property="og:url" content="https://zzheng2000-cyber.github.io/robotic-arm-portfolio/">
+  <meta property="og:image" content="https://zzheng2000-cyber.github.io/robotic-arm-portfolio/assets/preview.png">
+  <meta property="og:image:width" content="1160">
+  <meta property="og:image:height" content="450">
+  <meta property="og:image:alt" content="An orange KUKA iiwa robot arm and its simulated tool path.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f36122'/%3E%3Cpath d='M6 26h12M12 25 8 12l11-6 6 7-3 6' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body id="overview">
+<svg aria-hidden="true" class="sprites" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+  <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="reset" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1.6 7.2"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.5 20 12 7 19.5Z" fill="currentColor" stroke="currentColor" stroke-width="2.2"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+  <symbol id="orbit" viewBox="0 0 24 24"><path d="M5 8a9 4 0 1 0 14 0M2 6l3 2-1 4M12 4v16"/><circle cx="12" cy="11" r="2"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="m6 10 6 6 6-6m-6 6V3M3 17v4h18v-4"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  <symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7A11.6 11.6 0 0 0 8.3 23.3c.6.1.8-.3.8-.6V20c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.2 1.9 1.2 1 1.9 2.7 1.4 3.4 1.1.1-.8.4-1.3.8-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.2 1.2a11.5 11.5 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.7.2 2.9.1 3.2.7.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.4 5.8.4.4.8 1.2.8 2.2v3.7c0 .4.2.7.8.6A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+</svg>
+<a class="skip" href="#results">Skip to results</a>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="#overview">
+      <svg class="mark" viewBox="0 0 38 38" aria-hidden="true">
+        <path d="M4 33h17M12 31 7 17 22 6l8 7v4M26 22l4-4 4 4" fill="none" stroke="currentColor" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <g fill="var(--paper)" stroke="currentColor" stroke-width="3"><circle cx="8" cy="17" r="4.4"/><circle cx="22" cy="6" r="3.7"/></g>
+      </svg>
+      <span>Robotics portfolio</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#overview" aria-current="location">Overview</a>
+      <a href="#results">Results</a>
+      <a href="#method">Method</a>
+    </nav>
+    <a class="github" href="https://github.com/zzheng2000-cyber/robotic-arm-portfolio" target="_blank" rel="noopener" aria-label="View this portfolio on GitHub"><svg class="ico"><use href="#gh"/></svg>GitHub<svg class="ico diagonal"><use href="#arrow"/></svg></a>
+  </div>
+</header>
+<main>
+  <section class="hero wrap" aria-labelledby="title">
+    <div class="intro">
+      <div class="eyebrow"><span class="stroke"></span>KUKA LBR iiwa 14 R820</div>
+      <h1 id="title">Robotic arm<br>control<span class="orange">.</span></h1>
+      <p>I trained a neural network to position a seven-joint robot arm, then tested how well it could follow a moving target in simulation.</p>
+      <div class="actions">
+        <a class="btn primary" href="#results">Explore results <svg class="ico down"><use href="#arrow"/></svg></a>
+        <button type="button" class="btn plain" data-code><svg class="ico"><use href="#code"/></svg>View code</button>
+      </div>
+    </div>
+    <div class="demo" id="demo">
+      <div class="scene">
+        <canvas id="arm" width="780" height="660" tabindex="0" aria-label="Interactive KUKA arm. Drag to rotate, or use the arrow keys. Press Home to reset the view.">A 3D replay of simulated joint angles.</canvas>
+        <div class="scene-head">
+          <label class="selector path-choice"><span class="sr">Recorded path</span>
+            <select id="path" aria-label="Recorded path"></select>
+            <svg class="ico"><use href="#chevron"/></svg>
+          </label>
+          <button class="round reset" id="reset-view" title="Reset camera" aria-label="Reset camera"><svg class="ico"><use href="#reset"/></svg></button>
+        </div>
+        <div class="orbit-hint"><svg class="ico"><use href="#orbit"/></svg><span>Drag to rotate</span></div>
+        <div class="scene-meta"><span id="controller"></span><span id="time"></span><span id="state"></span></div>
+      </div>
+      <div class="transport">
+        <button id="animate" class="round" aria-label="Play replay" title="Play replay"><svg class="ico"><use href="#play"/></svg></button>
+        <input type="range" min="0" max="60" value="0" step="1" id="scrub" aria-label="Waypoint">
+        <output class="mono" for="scrub" id="frame">00 / 60</output>
+        <button class="speed mono" id="speed" aria-label="Playback speed">0.5×</button>
+      </div>
+      <noscript>Open this page with JavaScript enabled to rotate the model and inspect the results.</noscript>
+    </div>
+  </section>
+  <dl class="wrap metrics" aria-label="Study sizes and results">
+    <div><dt>Single-pose success</dt><dd>99.71<span>%</span></dd></div>
+    <div><dt>Test poses</dt><dd>15,000</dd></div>
+    <div><dt>Motion paths</dt><dd>160</dd></div>
+    <div><dt>Waypoints per controller</dt><dd>12,120</dd></div>
+  </dl>
+
+  <section class="wrap section" id="results">
+    <div class="eyebrow"><span class="num">01</span> Results</div>
+    <h2>Can the arm keep up?</h2>
+    <div class="two">
+      <p class="lead">On individual targets, the refined neural model passed <strong>14,956 of 15,000</strong> tests. The tool had to finish less than 5&nbsp;mm from the target with less than 2° of rotation error.</p>
+      <p class="lead">In a separate test of 160 paths, one missed waypoint meant the whole path failed. The classical solver completed <strong>130 paths</strong> using geometry alone. With simulated motors and 50&nbsp;ms per waypoint, it completed <strong>16</strong>.</p>
+    </div>
+    <div class="experiment">
+      <div class="choose">
+        <h3>Complete paths</h3>
+        <label class="selector policy"><span class="sr">Controller</span>
+          <select id="policy" aria-label="Controller">
+            <option value="DLS">Damped least squares</option>
+            <optgroup label="Five neural corrections"><option value="fixed_301">Fixed five · Seed 301</option><option value="fixed_302">Fixed five · Seed 302</option><option value="fixed_303">Fixed five · Seed 303</option></optgroup>
+            <optgroup label="Stop on first success"><option value="early_301">Early stop · Seed 301</option><option value="early_302">Early stop · Seed 302</option><option value="early_303">Early stop · Seed 303</option></optgroup>
+          </select><svg class="ico"><use href="#chevron"/></svg>
+        </label>
+      </div>
+      <div class="bench">
+        <div>
+          <p class="fine" id="policy-note"></p>
+          <div id="modes" aria-label="Test mode" role="group">
+            <button data-mode="1" aria-pressed="true">Kinematics <b></b></button>
+            <button data-mode="2" aria-pressed="false">Motor replay <b></b></button>
+            <button data-mode="3" aria-pressed="false">Feedback <b></b></button>
+          </div>
+          <p id="mode-copy" class="fine"></p>
+        </div>
+        <div class="matrix">
+          <div class="legend"><span>Complete</span><span>Missed</span><span>20 paths per row</span></div>
+          <div id="grid" role="group" aria-label="Path outcomes. Use the arrow keys to inspect a path."></div>
+          <div id="detail" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+    <p class="caption">The classical solver led the kinematic test. The six neural variants completed 91 to 102 paths. With feedback, the best neural run completed 15 paths, two more than the classical solver. A different training seed completed none.</p>
+  </section>
+
+  <section class="case" id="wrist">
+    <div class="wrap section">
+      <div class="eyebrow"><span class="num">02</span> A closer look</div>
+      <div class="case-grid">
+        <div>
+          <h2>One wrist turn,<br>50 milliseconds.</h2>
+          <p>At waypoint 62, the controller requested a <strong>200.70°</strong> change in the seventh joint. The simulated wrist moved <strong>6.75°</strong> before the deadline. The tool missed its target by 370&nbsp;mm.</p>
+          <button class="btn light" id="jump">Inspect waypoint 62 <svg class="ico"><use href="#arrow"/></svg></button>
+        </div>
+        <figure class="plot">
+          <figcaption>Joint 7 angle <span class="mono">Degrees</span></figcaption>
+          <div class="chart-legend"><span>Command</span><span>Simulated joint</span></div>
+          <svg viewBox="0 0 560 268" id="wrist-chart" role="img" aria-label="Commanded and simulated joint seven angles over 72 waypoints. The command changes sharply at waypoint 62."></svg>
+          <div class="plot-caption">Chirped wave 04 · Fixed five · Seed 302 · Motor replay</div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section method" id="method">
+    <div class="eyebrow"><span class="num">03</span> Method</div>
+    <h2>How I built the experiment</h2>
+    <div class="steps">
+      <article><h3>Generate the data</h3><p>I used CoppeliaSim to map 100,000 joint configurations to tool poses. I reserved 70,000 samples for training, 15,000 for validation and 15,000 for testing.</p></article>
+      <article><h3>Predict a correction</h3><p>I used Python and PyTorch to train a network that adjusts seven joint angles from the arm’s posture and the tool’s position and rotation errors. Forward kinematics let me check where each prediction would put the tool.</p></article>
+      <article><h3>Test whole paths</h3><p>I trained the network with three random seeds. For each seed, I tested a fixed five corrections and an early stop on success. I compared all six variants with damped least squares.</p></article>
+    </div>
+    <div class="files">
+      <div><h3>Check the numbers</h3><p>Run the Python analysis on three small CSV files. It uses the standard library and reads saved results. All measurements here come from simulation.</p></div>
+      <div class="actions"><button type="button" class="btn primary" data-download><svg class="ico"><use href="#download"/></svg>Code &amp; data <small>ZIP</small></button>
+        <button type="button" class="btn plain" data-code><svg class="ico"><use href="#code"/></svg>View code</button></div>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a href="https://github.com/zzheng2000-cyber" target="_blank" rel="noopener"><svg class="ico"><use href="#gh"/></svg>zzheng2000-cyber</a>
+  <button id="credits">Robot model credits</button>
+  <a href="#overview">Back to top <svg class="ico up"><use href="#arrow"/></svg></a>
+</footer>
+<dialog id="reader" aria-labelledby="dialog-title">
+  <div class="dialog-head"><h3 id="dialog-title"></h3><button id="dismiss" class="round" aria-label="Close"><svg class="ico"><use href="#close"/></svg></button></div>
+  <pre tabindex="0"><code id="source"></code></pre>
+  <div class="dialog-bottom"><button class="btn primary" data-download><svg class="ico"><use href="#download"/></svg>Download code &amp; data</button></div>
+</dialog>
+<script src="assets/study.js"></script>
+<script src="assets/model.js"></script>
+<script src="assets/arm.js"></script>
+<script src="assets/download.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

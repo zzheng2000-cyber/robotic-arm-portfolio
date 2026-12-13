@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="412" viewBox="0 0 1160 412" font-family="Arial,Helvetica,sans-serif">
+<title>Joint 7 in simulated motor replay</title>
+<desc>For fixed five, seed 302, the commanded seventh joint angle jumped from minus 170.43 to plus 30.27 degrees. The simulated motor moved 6.75 degrees.</desc>
+<rect width="1160" height="412" fill="#19201f"/>
+<text x="48" y="59" fill="#c2cfc9" font-size="17" text-anchor="start" font-weight="700">JOINT 7     /     MOTOR REPLAY</text>
+<text x="46" y="121" fill="#f6f7f2" font-size="42" text-anchor="start" font-weight="700">One 50 ms step</text>
+<text x="48" y="163" fill="#c2cfc9" font-size="23" text-anchor="start" font-weight="400">Waypoint 61 to 62</text>
+<text x="46" y="243" fill="#ff8846" font-size="55" text-anchor="start" font-weight="700">200.70°</text>
+<text x="263" y="240" fill="#ff8846" font-size="20" text-anchor="start" font-weight="400">requested</text>
+<text x="46" y="314" fill="#71d6c7" font-size="55" text-anchor="start" font-weight="700">6.75°</text>
+<text x="263" y="311" fill="#71d6c7" font-size="20" text-anchor="start" font-weight="400">simulated</text>
+<text x="48" y="370" fill="#c2cfc9" font-size="17" text-anchor="start" font-weight="400">Chirped wave 04 · Fixed five · Seed 302</text>
+<path d="M504.0 324.44 H1110.24" stroke="#47514e"/>
+<text x="489.0" y="330.44" fill="#c2cfc9" font-size="17" text-anchor="end" font-weight="400">-180°</text>
+<path d="M504.0 265.22 H1110.24" stroke="#47514e"/>
+<text x="489.0" y="271.22" fill="#c2cfc9" font-size="17" text-anchor="end" font-weight="400">-90°</text>
+<path d="M504.0 206.0 H1110.24" stroke="#47514e"/>
+<text x="489.0" y="212.0" fill="#c2cfc9" font-size="17" text-anchor="end" font-weight="400">0°</text>
+<path d="M504.0 146.78 H1110.24" stroke="#47514e"/>
+<text x="489.0" y="152.78" fill="#c2cfc9" font-size="17" text-anchor="end" font-weight="400">90°</text>
+<path d="M504.0 87.55999999999999 H1110.24" stroke="#47514e"/>
+<text x="489.0" y="93.55999999999999" fill="#c2cfc9" font-size="17" text-anchor="end" font-weight="400">180°</text>
+<text x="504.0" y="359" fill="#c2cfc9" font-size="17" text-anchor="middle" font-weight="400">0</text>
+<text x="605.04" y="359" fill="#c2cfc9" font-size="17" text-anchor="middle" font-weight="400">12</text>
+<text x="706.0799999999999" y="359" fill="#c2cfc9" font-size="17" text-anchor="middle" font-weight="400">24</text>
+<text x="807.12" y="359" fill="#c2cfc9" font-size="17" text-anchor="middle" font-weight="400">36</text>
+<text x="908.16" y="359" fill="#c2cfc9" font-size="17" text-anchor="middle" font-weight="400">48</text>
+<text x="1009.2" y="359" fill="#c2cfc9" font-size="17" text-anchor="middle" font-weight="400">60</text>
+<text x="1110.24" y="359" fill="#c2cfc9" font-size="17" text-anchor="middle" font-weight="400">72</text>
+<text x="807.12" y="390" fill="#c2cfc9" font-size="17" text-anchor="middle" font-weight="400">Waypoint</text>
+<path d="M1026.04 65 V326" stroke="#fff" stroke-dasharray="4 4"/>
+<text x="1026.04" y="52" fill="#ffffff" font-size="16" text-anchor="middle" font-weight="400">WP 62</text>
+<circle cx="510" cy="46" r="5.5" fill="#ff8846"/>
+<text x="523" y="52" fill="#c2cfc9" font-size="18" text-anchor="start" font-weight="400">Command</text>
+<polyline points="504.00,267.07 512.42,270.26 520.84,274.11 529.26,278.88 537.68,283.14 546.10,284.14 554.52,283.87 562.94,281.26 571.36,278.79 579.78,276.80 588.20,273.74 596.62,268.75 605.04,261.99 613.46,253.68 621.88,246.42 630.30,240.34 638.72,233.44 647.14,226.96 655.56,220.93 663.98,215.37 672.40,210.39 680.82,205.39 689.24,201.57 697.66,198.99 706.08,196.05 714.50,193.54 722.92,195.15 731.34,196.85 739.76,199.39 748.18,202.88 756.60,202.88 765.02,202.88 773.44,225.41 781.86,235.84 790.28,246.18 798.70,256.58 807.12,265.74 815.54,272.59 823.96,277.45 832.38,281.53 840.80,285.13 849.22,288.20 857.64,290.71 866.06,293.54 874.48,296.56 882.90,299.88 891.32,303.11 899.74,302.80 908.16,299.85 916.58,298.99 925.00,311.76 933.42,311.50 941.84,306.97 950.26,306.15 958.68,309.47 967.10,318.14 975.52,318.14 983.94,318.14 992.36,318.14 1000.78,318.14 1009.20,318.14 1017.62,318.14 1026.04,186.08 1034.46,185.04 1042.88,178.01 1051.30,165.76 1059.72,151.29 1068.14,136.06 1076.56,121.65 1084.98,121.65 1093.40,107.29 1101.82,105.26 1110.24,92.82" stroke="#ff8846" fill="none" stroke-linejoin="round" stroke-width="3.3"/>
+<circle cx="1026.04" cy="186.08" r="6" fill="#ff8846" stroke="#19201f" stroke-width="2"/>
+<circle cx="658" cy="46" r="5.5" fill="#71d6c7"/>
+<text x="671" y="52" fill="#c2cfc9" font-size="18" text-anchor="start" font-weight="400">Simulated angle</text>
+<polyline points="504.00,267.07 512.42,270.26 520.84,274.11 529.26,278.55 537.68,282.99 546.10,284.14 554.52,283.87 562.94,281.26 571.36,278.79 579.78,276.80 588.20,273.74 596.62,269.30 605.04,264.86 613.46,260.42 621.88,255.98 630.30,251.54 638.72,247.09 647.14,242.65 655.56,238.21 663.98,233.77 672.40,229.33 680.82,224.89 689.24,220.45 697.66,216.00 706.08,211.56 714.50,207.12 722.92,202.68 731.34,198.24 739.76,199.39 748.18,202.88 756.60,202.88 765.02,202.88 773.44,207.32 781.86,211.76 790.28,216.21 798.70,220.65 807.12,225.09 815.54,229.53 823.96,233.97 832.38,238.41 840.80,242.85 849.22,247.30 857.64,251.74 866.06,256.18 874.48,260.62 882.90,265.06 891.32,269.50 899.74,273.95 908.16,278.39 916.58,282.83 925.00,287.27 933.42,291.71 941.84,296.15 950.26,300.60 958.68,305.04 967.10,309.48 975.52,313.92 983.94,318.14 992.36,318.14 1000.78,318.14 1009.20,318.14 1017.62,318.14 1026.04,313.70 1034.46,309.26 1042.88,304.82 1051.30,300.38 1059.72,295.93 1068.14,291.49 1076.56,287.05 1084.98,282.61 1093.40,278.17 1101.82,273.73 1110.24,269.28" stroke="#71d6c7" fill="none" stroke-linejoin="round" stroke-width="3.3"/>
+<circle cx="1026.04" cy="313.70" r="6" fill="#71d6c7" stroke="#19201f" stroke-width="2"/>
+</svg>
